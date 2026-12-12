@@ -20,7 +20,7 @@ For information on other installation methods, please visit [Choosing an Install
 
 ## Installation
 
-You can install Koishi via the Koishi installer, which would deal with most of the problems automatically.This is recommended in general.
+You can install Koishi via the Koishi installer, which would deal with most of the problems automatically. This is recommended in general.
 
 ![msi-installer](/manual/windows/msi-installer-dark.webp) {.dark-only}
 
@@ -38,7 +38,7 @@ Double-click on the package and click Next all the way to wait for the installat
 
 ![start-menu](/manual/windows/start-menu-light.webp) {.light-only}
 
-Once the installation is complete, click on the Koishi icon to launch.The Koishi Console would be opened after a few seconds. Now you can start using Koishi.
+Once the installation is complete, click on the Koishi icon to launch. The Koishi Console would be opened after a few seconds. Now you can start using Koishi.
 
 ## Other Downloads
 
