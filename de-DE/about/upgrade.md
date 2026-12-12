@@ -91,7 +91,7 @@ plugins:
 - `bot.getMessageList()`
 - `bot.getReactionList()`
 
-上述 API 将不再返回 `Promise<T[]>` 而是返回一个 `Promise<List<T>>`，包含 `data` 属性和可选的 `next` 属性。`data` 包含了当前页的数据，`next` 则表示下一页的分页令牌。此外，对于上述每一个 API，我们还额外提供了返回异步迭代器的版本：
+上述 API 将不再返回 `Promise<T[]>` 而是返回一个 `Promise<List<T>>`，包含 `data` 属性和可选的 `next` 属性。 `data` 包含了当前页的数据，`next` 则表示下一页的分页令牌。此外，对于上述每一个 API，我们还额外提供了返回异步迭代器的版本：
 
 ```ts
 for (const item of await bot.getChannelList())  // old
@@ -116,7 +116,7 @@ for await (const item of bot.getChannelIter())  // new
 
 ## Server 插件独立 <badge>v4.16.0</badge>
 
-在 4.16.0 版本中，我们将 `Server` 服务从 Koishi 中分离出来，独立成了 [@koishijs/plugin-server](../plugins/develop/server.md) 插件。Koishi CLI 提供了自动迁移机制，因此任何使用 CLI 启动 Koishi 的用户无需进行任何操作。
+在 4.16.0 版本中，我们将 `Server` 服务从 Koishi 中分离出来，独立成了 [@koishijs/plugin-server](../plugins/develop/server.md) 插件。 Koishi CLI 提供了自动迁移机制，因此任何使用 CLI 启动 Koishi 的用户无需进行任何操作。
 
 如果你是将 Koishi 作为依赖调用的进阶开发者，你需要执行下列操作完成升级：
 
@@ -153,7 +153,7 @@ if (type === 'image' || type === 'img') {
 
 ## HTTP 插件独立 <badge>v4.17.6</badge>
 
-在 4.17.6 版本中，我们将 HTTP 服务从 Koishi 中分离出来，独立成了 [@koishijs/plugin-http](../plugins/develop/http.md) 插件。Koishi CLI 提供了自动迁移机制，因此任何使用 CLI 启动 Koishi 的用户无需进行任何操作。
+在 4.17.6 版本中，我们将 HTTP 服务从 Koishi 中分离出来，独立成了 [@koishijs/plugin-http](../plugins/develop/http.md) 插件。 Koishi CLI 提供了自动迁移机制，因此任何使用 CLI 启动 Koishi 的用户无需进行任何操作。
 
 如果你是将 Koishi 作为依赖调用的进阶开发者，你需要执行下列操作完成升级：
 
