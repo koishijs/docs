@@ -34,13 +34,13 @@ Koishi 需要 [Node.js](https://nodejs.org/) (最低 v18，推荐使用 LTS) 运
 
 ![home](/manual/nodejs/home-light.webp) {.light-only}
 
-在这里可以看到两个巨大的按钮，分别对应着 **LTS (长期维护版)** 和 **Current (最新版本)**。The stable LTS version is recommended. Click the button to download the installer.
+在这里可以看到两个巨大的按钮，分别对应着 **LTS (长期维护版)** 和 **Current (最新版本)**。 The stable LTS version is recommended. Click the button to download the installer.
 
 Then, launch the installer you just downloaded, complete the installation process.
 
 ### NPM
 
-Node.js 自带名为 [npm](https://www.npmjs.com/) 的包管理器，你可以直接使用它。We also recommend more powerful [Yarn](https://classic.yarnpkg.com/) as package manager.It is very simple to install Yarn, just enter the following command into command line.
+Node.js 自带名为 [npm](https://www.npmjs.com/) 的包管理器，你可以直接使用它。 We also recommend more powerful [Yarn](https://classic.yarnpkg.com/) as package manager. It is very simple to install Yarn, just enter the following command into command line.
 
 ```sh
 # install yarn
@@ -91,7 +91,7 @@ Open a command line, cd to the directory that you want to create a Koishi templa
 
 - Windows：`C:\dev` 或者 `D:\dev` (也不要直接在盘根创建项目，最好是建一层目录)
 - 其他操作系统：`~/dev`
-  :::
+:::
 
 Enter the following command to create Koishi template project:
 
@@ -111,7 +111,7 @@ Follow the prompts and finalize the initialization process.
 
 ## Launch the Application
 
-If you have successfully finalized the operations above, your application should be already launched, the Koishi Console Web UI should be also opened. 如果你想要关闭应用，可以在命令行中按下 `Ctrl+C` 组合键。When your application is terminated, you could enter the following command to launch it again:
+If you have successfully finalized the operations above, your application should be already launched, the Koishi Console Web UI should be also opened. 如果你想要关闭应用，可以在命令行中按下 `Ctrl+C` 组合键。 When your application is terminated, you could enter the following command to launch it again:
 
 :::tabs code
 
