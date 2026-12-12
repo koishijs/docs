@@ -54,7 +54,7 @@ git config --global user.email "you@example.com"
 
 - Windows：`C:\dev` 或者 `D:\dev` (也不要直接在盘根创建项目，最好是建一层目录)
 - 其他操作系统：`~/dev`
-  :::
+:::
 
 以下のコマンドを入力して Koishi プロジェクトを作成します：
 
