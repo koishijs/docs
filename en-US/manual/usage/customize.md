@@ -57,16 +57,16 @@ Many times, we hope that certain features can only be used for certain group or 
 ### Plugin Filters
 
 :::tip
-少数插件与聊天平台无关，例如控制台、数据库插件等。These plugins therefore have no filter settings.
+少数插件与聊天平台无关，例如控制台、数据库插件等。 These plugins therefore have no filter settings.
 :::
 
-Most of the plugins provide filter settings at the top of the plugin details page.Click the 'Add Condition' button to create a filter condition.Can include or exclude any platform/user/group/channel/robot by setting filters.
+Most of the plugins provide filter settings at the top of the plugin details page. Click the 'Add Condition' button to create a filter condition. Can include or exclude any platform/user/group/channel/robot by setting filters.
 
 :::tip
 如果不知道这些 ID 是什么，可以使用 [获取账号信息](./platform.md#获取账号信息) 中介绍的 [inspect](../../plugins/common/inspect.md) 插件。
 :::
 
-After adding a condition, you will find that the button below has changed to two options: "Add AND Condition" and "Add OR Condition".Koishi's filter supports a Protein secondary structure. A series of conditions in the inner layer form a condition group with a logical relationship of "and", and a series of bars in the outer layer form the final filter condition with a recursive relationship of "or".
+After adding a condition, you will find that the button below has changed to two options: "Add AND Condition" and "Add OR Condition". Koishi's filter supports a Protein secondary structure. A series of conditions in the inner layer form a condition group with a logical relationship of "and", and a series of bars in the outer layer form the final filter condition with a recursive relationship of "or".
 
 ### Conditional Properties
 
@@ -76,7 +76,7 @@ Koishi not only supports setting up filters at the plugin level, but certain con
 
 ![computed](/manual/console/computed.light.webp) {.light-only}
 
-Click this [..] button to turn a regular configuration item into a calculationWe can configure a series of values that meet a filter, and a default value that does not meet anything.
+Click this [..] button to turn a regular configuration item into a calculation We can configure a series of values that meet a filter, and a default value that does not meet anything.
 
 By utilizing this feature, we can achieve some complex functions, such as:
 
@@ -92,11 +92,11 @@ Koishi supports internationalization natively, which means that a Koishi bot cou
 
 In Koishi, each user and channel managed by the application itself can independently set language preferences.其中，应用级别的默认语言通过全局配置项 `locale` 来设置，而用户、频道的语言偏好则通过 [admin](../../plugins/common/admin.md) 插件提供的 `user.locale` 和 `channel.locale` 指令来管理 (还记得指令系统中的 [这个例子](./command.md#子指令) 吧)。
 
-默认情况下，语言偏好的优先级是 频道 > 用户 > 全局。A group may have a large number of users who use different native languages participating in discussions, and different language channels are usually set up to facilitate communication.而对于此类情况，频道优先策略就可以让机器人在这些频道内始终使用预设好的语言来回答，而对于未设置语言偏好的频道，机器人仍然会遵循用户的偏好设置。当然，你也可以通过全局配置项 `i18n.output` 来更改此行为。
+默认情况下，语言偏好的优先级是 频道 > 用户 > 全局。 A group may have a large number of users who use different native languages participating in discussions, and different language channels are usually set up to facilitate communication.而对于此类情况，频道优先策略就可以让机器人在这些频道内始终使用预设好的语言来回答，而对于未设置语言偏好的频道，机器人仍然会遵循用户的偏好设置。当然，你也可以通过全局配置项 `i18n.output` 来更改此行为。
 
 ### Localize Text
 
-Of course, most plugins only support Chinese.If you want to make your Koishi bot support other languages, you can modify texts of plugins locally, instead of sending Pull Requests to their authors.
+Of course, most plugins only support Chinese. If you want to make your Koishi bot support other languages, you can modify texts of plugins locally, instead of sending Pull Requests to their authors.
 
 Click 'Localization' on the activity bar, you will see page like below:
 
