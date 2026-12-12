@@ -31,7 +31,7 @@ docker run -p 5140:5140 koishijs/koishi
 
 :::
 
-许多插件依赖 [koishi-plugin-puppeteer](https://www.npmjs.com/package/koishi-plugin-puppeteer) 来进行图片渲染，故默认镜像中包含 Chromium。Si vous estimez que l'image Docker est trop volumineuse et que vous n'avez pas besoin de Chromium préinstallé, nous proposons également une version légère :
+许多插件依赖 [koishi-plugin-puppeteer](https://www.npmjs.com/package/koishi-plugin-puppeteer) 来进行图片渲染，故默认镜像中包含 Chromium。 Si vous estimez que l'image Docker est trop volumineuse et que vous n'avez pas besoin de Chromium préinstallé, nous proposons également une version légère :
 
 :::tabs code
 
@@ -52,8 +52,8 @@ Une fois démarré, la Console Koishi sera disponible sur le port 5140.
 如果需要更正时区，请使用 `-e TZ=Asia/Shanghai` 来设置时区。
 
 :::tip
-Koishi 本体及其插件都可以控制台完成更新。Après la persistance des fichiers, la mise à jour du conteneur ne mettra à jour que certaines versions de logiciels tels que Chromium et Node.js, par exemples.:::
+Koishi 本体及其插件都可以控制台完成更新。 Après la persistance des fichiers, la mise à jour du conteneur ne mettra à jour que certaines versions de logiciels tels que Chromium et Node.js, par exemples.:::
 
 ## Installation de plugins
 
-在容器运行时，可以通过在浏览器中访问 `http://宿主机地址:5140` 在控制台中安装和启用插件。Si vous ne parvenez pas à y accéder, veuillez vérifier la configuration de votre pare-feu.
+在容器运行时，可以通过在浏览器中访问 `http://宿主机地址:5140` 在控制台中安装和启用插件。 Si vous ne parvenez pas à y accéder, veuillez vérifier la configuration de votre pare-feu.
