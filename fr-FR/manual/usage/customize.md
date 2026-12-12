@@ -21,7 +21,7 @@ Koishi 内部有一套默认的权限系统，它为每个用户赋予了一个�
 
 你可以基于这套准则对指令进行 [权限管理](./command.md#权限管理)，也可以用于部分 [计算属性](#计算属性) 的配置项中。
 
-通过 [配置登录插件](./platform.md#配置登录插件) 的方式，你可以快速拥有一个 5 级权限的管理员账号。Ensuite, vous pouvez attribuer des autorisations à d'autres utilisateurs.
+通过 [配置登录插件](./platform.md#配置登录插件) 的方式，你可以快速拥有一个 5 级权限的管理员账号。 Ensuite, vous pouvez attribuer des autorisations à d'autres utilisateurs.
 
 安装 [admin](../../plugins/common/admin.md) 插件。该插件提供了名为 `authorize` 的指令，可以设置其他用户的权限等级：
 
@@ -66,7 +66,7 @@ Chaque utilisateur ne peut interagir qu'avec des utilisateurs de niveau d'autori
 如果不知道这些 ID 是什么，可以使用 [获取账号信息](./platform.md#获取账号信息) 中介绍的 [inspect](../../plugins/common/inspect.md) 插件。
 :::
 
-添加一个条件后，你会发现下方的按钮变成了「添加『与』条件」和「添加『或』条件」两个。Koishi 的过滤器支持二级结构，内层的一系列条件以「与」的逻辑关系组成条件组，外层的一系列条件组以「或」的逻辑关系组成最终的过滤条件。
+添加一个条件后，你会发现下方的按钮变成了「添加『与』条件」和「添加『或』条件」两个。 Koishi 的过滤器支持二级结构，内层的一系列条件以「与」的逻辑关系组成条件组，外层的一系列条件组以「或」的逻辑关系组成最终的过滤条件。
 
 ### 条件属性
 
