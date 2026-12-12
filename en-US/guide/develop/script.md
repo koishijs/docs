@@ -47,7 +47,7 @@ Koishi's command line tool supports auto-restart. When the process running Koish
 
 ## Development Mode
 
-除了 `start` 以外，模板项目还准备了名为 `dev` 的开发模式启动脚本。Running the following command line in the workspace root can start the application in development mode:
+除了 `start` 以外，模板项目还准备了名为 `dev` 的开发模式启动脚本。 Running the following command line in the workspace root can start the application in development mode:
 
 :::tabs code
 
@@ -61,7 +61,7 @@ yarn dev
 
 :::
 
-如你所见，`dev` 相当于在 `start` 指令的基础上添加了额外的参数和环境变量。These options enable us to use additional features, while the environment variables can affect some behaviors of the plugins.
+如你所见，`dev` 相当于在 `start` 指令的基础上添加了额外的参数和环境变量。 These options enable us to use additional features, while the environment variables can affect some behaviors of the plugins.
 
 ### TypeScript Support
 
