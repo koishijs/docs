@@ -19,7 +19,7 @@
 - **param:** `any[]` 事件的参数
 - 返回值: `boolean` 匹配结果
 
-同时触发所有 event 事件的能够匹配 session 对象的回调函数。emit 为同步，parallel 为异步。
+同时触发所有 event 事件的能够匹配 session 对象的回调函数。 emit 为同步，parallel 为异步。
 
 ### ctx.bail(session?, event, ...param)
 
@@ -30,7 +30,7 @@
 - **param:** `any[]` 事件的参数
 - 返回值: `boolean` 匹配结果
 
-依次触发所有 event 事件的能够匹配 session 对象的回调函数。当返回一个 false, null, undefined 以外的值时将这个值作为结果返回。bail 为同步，serial 为异步。
+依次触发所有 event 事件的能够匹配 session 对象的回调函数。当返回一个 false, null, undefined 以外的值时将这个值作为结果返回。 bail 为同步，serial 为异步。
 
 ### ctx.on(event, listener, prepend?)
 
