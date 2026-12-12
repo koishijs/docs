@@ -91,7 +91,7 @@ yarn config set registry https://registry.npmmirror.com
 
 - Windows：`C:\dev` 或者 `D:\dev` (也不要直接在盘根创建项目，最好是建一层目录)
 - 其他操作系统：`~/dev`
-  :::
+:::
 
 输入下面的命令以创建 Koishi 项目：
 
