@@ -182,7 +182,7 @@ if (type === 'text') {
 } else ...
 ```
 
-接着，我们需要在 `flush` 方法中处理资源元素。Telegram 的资源上传接口是 `sendPhoto`、`sendAudio` 等，与文本所用的 `sendMessage` 不同，因此我们需要根据资源类型进行判断：
+接着，我们需要在 `flush` 方法中处理资源元素。 Telegram 的资源上传接口是 `sendPhoto`、`sendAudio` 等，与文本所用的 `sendMessage` 不同，因此我们需要根据资源类型进行判断：
 
 ```ts
 class TelegramMessageEncoder<C extends Context> extends MessageEncoder<C, TelegramBot<C>> {
