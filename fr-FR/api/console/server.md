@@ -59,7 +59,7 @@ interface Entry {
 
 - **data:** `any` 要发送的数据
 
-向客户端发送数据。`data` 会被序列化为 JSON 字符串。
+向客户端发送数据。 `data` 会被序列化为 JSON 字符串。
 
 ## 类：DataService <badge>抽象</badge>
 
