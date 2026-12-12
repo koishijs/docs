@@ -1,6 +1,6 @@
 # Login and Bind Account
 
-Koishi describes itself as a "cross-platform" framework, but what does this "cross-platform" mean?This doesn't just mean that Koishi supports multiple running platforms, but that Koishi can access multiple chat platforms simultaneously and provide the most native experience possible:
+Koishi describes itself as a "cross-platform" framework, but what does this "cross-platform" mean? This doesn't just mean that Koishi supports multiple running platforms, but that Koishi can access multiple chat platforms simultaneously and provide the most native experience possible:
 
 - Koishi provides a unified interface so you can enjoy the full Koishi ecosystem on any chat platform。
 - Koishi app can access multiple chat platforms at the same time, so users can interact with your bot on any platform。
@@ -30,11 +30,11 @@ If you want to login or bind your account, the platform name and user ID here wi
 
 ## 控制台登录 {#console-login}
 
-[auth](../../plugins/console/auth.md) 插件允许任何用户在控制台登录 Koishi 账号并管理自己的用户信息。In addition, the plugin comes with an administrator account, which is the most convenient way to raise the rights of users who have just built Koishi.
+[auth](../../plugins/console/auth.md) 插件允许任何用户在控制台登录 Koishi 账号并管理自己的用户信息。 In addition, the plugin comes with an administrator account, which is the most convenient way to raise the rights of users who have just built Koishi.
 
 ### Configure Login Plugin
 
-Click on the Auth plugin in the Plugin Configuration screen.At this point we will see that there is an "Administrator Settings" tab.
+Click on the Auth plugin in the Plugin Configuration screen. At this point we will see that there is an "Administrator Settings" tab.
 
 ![plugin-login](/manual/console/plugin-login.light.webp) {.light-only}
 
@@ -48,25 +48,25 @@ Enter the password you've prepared. Click "Activate plugin".此时会弹出一�
 
 ### Ordinary user login
 
-If you are a regular user of the bot and the bot is configured with the console login plugin, then when you first enter the console, you will find that only a few pages are accessible.The reason for this is that you do not have a login.
+If you are a regular user of the bot and the bot is configured with the console login plugin, then when you first enter the console, you will find that only a few pages are accessible. The reason for this is that you do not have a login.
 
-Enter your Platform Name and User ID when you clicked the lower left Login button and selected Platform Account Login.Click "Get Verification Code" and send the verification code that appears on the page to the bot via the private chat of the account above to complete the registration.
+Enter your Platform Name and User ID when you clicked the lower left Login button and selected Platform Account Login. Click "Get Verification Code" and send the verification code that appears on the page to the bot via the private chat of the account above to complete the registration.
 
 ![login-platform](/manual/console/login-platform.light.webp) {.light-only}
 
 ![login-platform](/manual/console/login-platform.dark.webp) {.dark-only}
 
-Once you are logged in, you will be redirected to your personal page.In this page you can change your username and password.Ordinary users can only log in with their platform account for the first time, and after setting a username and password, click "Apply Changes" in the upper right corner to log in with a user password in the future.
+Once you are logged in, you will be redirected to your personal page. In this page you can change your username and password. Ordinary users can only log in with their platform account for the first time, and after setting a username and password, click "Apply Changes" in the upper right corner to log in with a user password in the future.
 
 ## Account Binding
 
-Koishi supports account binding. This means that one Koishi account can correspond to multiple platform users at the same time.No matter what platform you are interacting with the bot on, the data will be shared once the binding is complete.
+Koishi supports account binding. This means that one Koishi account can correspond to multiple platform users at the same time. No matter what platform you are interacting with the bot on, the data will be shared once the binding is complete.
 
 Koishi currently offers two official plugins for account binding, which we will introduce one by one.
 
 ### Binding in the console
 
-Any user can bind a platform account to their personal page after logging in to the console.Click the "Add" button to the right of "Platform Account Binding" and complete the process by logging in with the account you want to bind, and you're done.
+Any user can bind a platform account to their personal page after logging in to the console. Click the "Add" button to the right of "Platform Account Binding" and complete the process by logging in with the account you want to bind, and you're done.
 
 ![profile](/manual/console/profile.light.webp) {.light-only}
 
@@ -81,18 +81,18 @@ Click the "Disconnect" button on the right side of the platform account if you w
 <chat-panel>
 <chat-message nickname="Alice">bind</chat-message>
 <chat-message nickname="Koishi">
-<p>You can use the bind command for binding user data across multiple platforms.During the binding process, the user data on the original platform is completely preserved, while the user data on the target platform is overwritten with the data on the original platform.</p>
+<p>You can use the bind command for binding user data across multiple platforms. During the binding process, the user data on the original platform is completely preserved, while the user data on the target platform is overwritten with the data on the original platform.</p>
 <p>Please confirm that the current platform is your target platform and send the following text to the bot on the original platform using your account within 5 minutes:</p>
 <p>Koishi/123456</p>
 </chat-message>
 </chat-panel>
 
-跟随提示，使用原始平台账号向机器人发送 `Koishi/123456`。The binding is complete at this point if your first message is a private chat message.The bot will ask you to confirm again if your first message is a guild chat message:
+跟随提示，使用原始平台账号向机器人发送 `Koishi/123456`。 The binding is complete at this point if your first message is a private chat message. The bot will ask you to confirm again if your first message is a guild chat message:
 
 <chat-panel>
 <chat-message nickname="Alice">Koishi/123456</chat-message>
 <chat-message nickname="Koishi">
-<p>Token verification successful!The second step is described below.</p>
+<p>Token verification successful! The second step is described below.</p>
 <p>Please use your account to send the following text to the bot on the target platform within the next 5 minutes:</p>
 <p>Koishi/654321</p>
 <p>Attention: The current platform is your original platform, the user data here will overwrite the data of the target platform.</p>
