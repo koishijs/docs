@@ -36,7 +36,7 @@ You can learn more about the features and usage of each interface in the followi
 ## Install Plugins
 
 :::warning
-Koishi team doesn't warrant the availability of third-party plugins.Plugins from unknown sources may break Koishi to crash, or have very serious consequences.
+Koishi team doesn't warrant the availability of third-party plugins. Plugins from unknown sources may break Koishi to crash, or have very serious consequences.
 If you have problems after downloading plugins, you can go to the user group or forum to provide feedback.
 In addition, some plugins are marked as "unsafe" and install such plugins will not be supported by the official group.
 :::
@@ -51,22 +51,22 @@ Wait for a moment, and the plugin will be installed successfully.
 
 ## Enable and Disable Plugins
 
-Koishi will not enable the plugin you just installed. You need to manually configure and enable it.Go to the "Plugin Configuration" page, where various configured plugins are listed in the left column.
+Koishi will not enable the plugin you just installed. You need to manually configure and enable it. Go to the "Plugin Configuration" page, where various configured plugins are listed in the left column.
 Among these, <span class="light-only">black</span><span class="dark-only">white</span> fonts show plugins that are running, while gray fonts show plugins that are not running yet.
 
 ![plugins](/manual/console/plugins.light.webp) {.light-only}
 
 ![plugins](/manual/console/plugins.dark.webp) {.dark-only}
 
-We can see that the name of the echo plugin is grey, indicating that it is not running.The echo plugin does not have any configurable items, so the details page on the right side is empty.We can directly click on the "Enable Plugin" button in the upper right corner and see the "Enable success" reminder that the echo plugin is already running.
+We can see that the name of the echo plugin is grey, indicating that it is not running. The echo plugin does not have any configurable items, so the details page on the right side is empty. We can directly click on the "Enable Plugin" button in the upper right corner and see the "Enable success" reminder that the echo plugin is already running.
 
 It is also easy to disable the "echo" plugin.
-Click the "Disable Plugin" button in the upper right corner, then the plugin will stop running.Disabling a plugin will neither delete the plugin code nor delete the plugin configuration, so you can re-enable it at any time.
+Click the "Disable Plugin" button in the upper right corner, then the plugin will stop running. Disabling a plugin will neither delete the plugin code nor delete the plugin configuration, so you can re-enable it at any time.
 
 ## Plugins configurations
 
 :::warning
-When configuring plugins, please remember this principle: Don't change any configuration unless necessary. Koishi is designed to take into account both extension and utility, and many of the basic features are provided in the form of built-in plugins. The "Marketplace" and "Plugin Configuration" pages that we are already using are also provided by the "market" plugin and the "config" plugin preloaded.It is because all preloaded plugins are well configured, so you do not usually need to modify the preloaded plugins' configuration.Changing the preloaded plugins' configuration or delete the preloaded plugins may cause Koishi to run improperly.
+When configuring plugins, please remember this principle: Don't change any configuration unless necessary. Koishi is designed to take into account both extension and utility, and many of the basic features are provided in the form of built-in plugins. The "Marketplace" and "Plugin Configuration" pages that we are already using are also provided by the "market" plugin and the "config" plugin preloaded. It is because all preloaded plugins are well configured, so you do not usually need to modify the preloaded plugins' configuration. Changing the preloaded plugins' configuration or delete the preloaded plugins may cause Koishi to run improperly.
 :::
 
 While the "echo" plugin does not require configuration, more complex plugins often provide configurations that allow users to control the behavior of plugins.
@@ -87,16 +87,16 @@ In this page, we can see many configurations, where you need to take note of:
 
 Koishi provides a mechanism to group the plugins. You can add plugins into the groups to manage them at a time.
 
-Koishi pre-configured some groups during the installation, while newly installed plugins will be placed at the bottom of the plugin list, indicating that it does not belong to any group.Both plugins and groups can change the order or move between groups by clicking and dragging.Believe you also find that the groups can be nested.
+Koishi pre-configured some groups during the installation, while newly installed plugins will be placed at the bottom of the plugin list, indicating that it does not belong to any group. Both plugins and groups can change the order or move between groups by clicking and dragging. Believe you also find that the groups can be nested.
 
-Creating a new group is also simple.In "Global Configuration" or in any group page, click the "Create Group" button in the top right corner to create a new group.The name of the new group is randomly generated, but you can change it by clicking on the name to the name you like.The groups can unfold and fold by clicking on the small triangle in the left bar.
+Creating a new group is also simple. In "Global Configuration" or in any group page, click the "Create Group" button in the top right corner to create a new group. The name of the new group is randomly generated, but you can change it by clicking on the name to the name you like. The groups can unfold and fold by clicking on the small triangle in the left bar.
 
 此外，[过滤器](../usage/customize.md#filters) 机制也可用于分组，便于控制一系列插件的行为。
 
 ### Adding More Plugins
 
 :::tip
-In general, a plugin can only run one configuration at a time.Please refer to [Maintaining Multiple Configurations] (.. /recipe/multiple.md).
+In general, a plugin can only run one configuration at a time. Please refer to [Maintaining Multiple Configurations] (.. /recipe/multiple.md).
 :::
 
 If an installed plugin is not shown in the plugin list, you can also add it manually.
@@ -110,7 +110,7 @@ Click on the plugin to be added in the dialog box to create a plugin configurati
 ### Remove Plugin or Group
 
 :::danger
-注意：此操作无法被撤销，如果你想要恢复之前的配置，只能再次手动添加。Please be careful.
+注意：此操作无法被撤销，如果你想要恢复之前的配置，只能再次手动添加。 Please be careful.
 :::
 
 Click Remove Plugin button in the top right corner in the configuration page of any plugin to remove the plugin configuration. Similarly, you can remove a plugin group by clicking "Remove Group" in the top right corner of its configuration page.
@@ -122,11 +122,11 @@ When removing groups, all plugins in the group will also be deleted.
 依赖管理功能仅为生产环境设计。如果当前 Koishi 是开发环境，请使用 [`dep`](../../guide/develop/workspace.md#dep) 命令来更新依赖。
 :::
 
-Go to the "Dependency Management" page. You can see the dependency list here.Dependencies may include Koishi properties, various plugins, and packages that support plugins to run, etc.
+Go to the "Dependency Management" page. You can see the dependency list here. Dependencies may include Koishi properties, various plugins, and packages that support plugins to run, etc.
 
 When the status shows "Has Update", you can click the "Modify" button on the right, select the version you need in the top left corner of the popup dialog, and click "Updated" in the bottom right corner to complete your Updated.
 
-You can also update multiple plugins. Select the version you need by relying on the dropdown menu on the right side of the dependency name. Then press the "Apply changes" button in the upper right corner.In addition, the "Update All" button in the top right corner can update all dependencies versions once(you still need to click "Apply" button).
+You can also update multiple plugins. Select the version you need by relying on the dropdown menu on the right side of the dependency name. Then press the "Apply changes" button in the upper right corner. In addition, the "Update All" button in the top right corner can update all dependencies versions once(you still need to click "Apply" button).
 
 ![dependencies](/manual/console/dependencies.light.webp) {.light-only}
 
