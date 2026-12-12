@@ -27,7 +27,7 @@ yarn setup [name] [-c] [-m] [-G]
 - **-m, --monorepo:** 创建 monorepo 的插件
 - **-G, --no-git:** 跳过 git 初始化
 
-我们假设你创建了一个叫 `example` 的插件。you will see the following directory structure:
+我们假设你创建了一个叫 `example` 的插件。 you will see the following directory structure:
 
 ```diff{3-6}
 root
@@ -57,7 +57,7 @@ export function apply(ctx: Context) {
 }
 ```
 
-以 [开发模式](./script.md#开发模式) 重新运行你的项目，在左侧活动栏前往「插件配置」，在插件列表中选择一个分组或选择最顶上的「全局配置」，此时可以在右上角找到「添加插件」按钮。点击该按钮并选择你刚才创建的插件名称，你会立即在网页控制台的配置界面中看到 `example` 插件。Just click to enable it, and you can interact with the bot:
+以 [开发模式](./script.md#开发模式) 重新运行你的项目，在左侧活动栏前往「插件配置」，在插件列表中选择一个分组或选择最顶上的「全局配置」，此时可以在右上角找到「添加插件」按钮。点击该按钮并选择你刚才创建的插件名称，你会立即在网页控制台的配置界面中看到 `example` 插件。 Just click to enable it, and you can interact with the bot:
 
 <chat-panel>
 <chat-message nickname="Alice">Hello</chat-message>
@@ -82,7 +82,7 @@ yarn setup @alice/example
 
 :::
 
-此外，你还需要额外修改 `tsconfig.json` 文件。Open this file, and you will see the following content:
+此外，你还需要额外修改 `tsconfig.json` 文件。 Open this file, and you will see the following content:
 
 ```json {6}
 {
@@ -124,7 +124,7 @@ yarn build [...name]
 
 ## 添加依赖 {#add}
 
-插件创建时，`package.json` 中已经包含了一些必要的依赖。If you need to add other dependencies, you can use the following command:
+插件创建时，`package.json` 中已经包含了一些必要的依赖。 If you need to add other dependencies, you can use the following command:
 
 :::tabs code
 
@@ -168,7 +168,7 @@ yarn dep
 :::
 
 :::tip
-如果你想要贡献原始仓库，在开始执行下面的操作之前，请确保你对要开发的仓库有写入权限。If not, you should first create your own fork and then replace the repository name below with the name of your fork. 举个例子，假如你的 GitHub 用户名是 `alice`，那么下面你使用的仓库名称应当是 `alice/koishi-plugin-forward` 而不是 `koishijs/koishi-plugin-forward`。
+如果你想要贡献原始仓库，在开始执行下面的操作之前，请确保你对要开发的仓库有写入权限。 If not, you should first create your own fork and then replace the repository name below with the name of your fork. 举个例子，假如你的 GitHub 用户名是 `alice`，那么下面你使用的仓库名称应当是 `alice/koishi-plugin-forward` 而不是 `koishijs/koishi-plugin-forward`。
 :::
 
 Secondary development refers to debugging or modifying plugins in other repositories. In this case, you need to first clone the corresponding repository to your local environment and then carry out debugging and modifications.
