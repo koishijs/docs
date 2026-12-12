@@ -96,7 +96,7 @@ ctx.on('dialogue/before-search', callback, true)
 
 如果你开发的插件希望允许其他插件扩展，那么触发事件就是最简单的方式。
 
-触发事件的基本用法也都与 EventEmitter 类似，第一个参数是事件名称，之后的参数对应回调函数的参数。Below is an example:
+触发事件的基本用法也都与 EventEmitter 类似，第一个参数是事件名称，之后的参数对应回调函数的参数。 Below is an example:
 
 ```ts
 declare module 'koishi' {
