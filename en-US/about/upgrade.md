@@ -153,7 +153,7 @@ if (type === 'image' || type === 'img') {
 
 ## HTTP 插件独立 <badge>v4.17.6</badge>
 
-在 4.17.6 版本中，我们将 HTTP 服务从 Koishi 中分离出来，独立成了 [@koishijs/plugin-http](../plugins/develop/http.md) 插件。The Koishi CLI would automatically migrate it, so end users who launch Koishi with the CLI don't need to take any action.
+在 4.17.6 版本中，我们将 HTTP 服务从 Koishi 中分离出来，独立成了 [@koishijs/plugin-http](../plugins/develop/http.md) 插件。 The Koishi CLI would automatically migrate it, so end users who launch Koishi with the CLI don't need to take any action.
 
 If you use Koishi with a programmactially method, follow these steps to complete the upgrade:
 
