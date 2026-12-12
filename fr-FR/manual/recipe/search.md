@@ -33,7 +33,7 @@ De plus, il existe d'autres critères de filtrage sans identifiant spécifique :
 
 </div>
 
-上述的过滤条件也可以反向选择，例如 `not:insecure` 或 `created:<date`。Dans la barre à gauche, vous pouvez cliquer sur le nom de l'identifiant pour le sélectionner, un deuxième clic le sélectionne en mode inverse, et un troisième clic annule la sélection.
+上述的过滤条件也可以反向选择，例如 `not:insecure` 或 `created:<date`。 Dans la barre à gauche, vous pouvez cliquer sur le nom de l'identifiant pour le sélectionner, un deuxième clic le sélectionne en mode inverse, et un troisième clic annule la sélection.
 
 ## Catégories des plugins
 
