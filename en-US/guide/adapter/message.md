@@ -182,7 +182,7 @@ if (type === 'text') {
 } else ...
 ```
 
-接着，我们需要在 `flush` 方法中处理资源元素。Telegram 的资源上传接口是 `sendPhoto`、`sendAudio` 等，与文本所用的 `sendMessage` 不同，因此我们需要根据资源类型进行判断：
+接着，我们需要在 `flush` 方法中处理资源元素。 Telegram 的资源上传接口是 `sendPhoto`、`sendAudio` 等，与文本所用的 `sendMessage` 不同，因此我们需要根据资源类型进行判断：
 
 ```ts
 class TelegramMessageEncoder<C extends Context> extends MessageEncoder<C, TelegramBot<C>> {
@@ -301,7 +301,7 @@ h.image(`http://${host}/image/${message_id}/${image_key}?self_id=${selfId}`)
 
 ### 扩展消息元素 {#extension}
 
-平台可以提供扩展消息元素，但需要加上平台通用名称作为前缀。Below is an example:
+平台可以提供扩展消息元素，但需要加上平台通用名称作为前缀。 Below is an example:
 
 ```html
 <kook:card size="lg">
@@ -309,7 +309,7 @@ h.image(`http://${host}/image/${message_id}/${image_key}?self_id=${selfId}`)
 </kook:card>
 ```
 
-标准元素的平台扩展属性也可以通过加上平台通用名称作为前缀的方式声明。Below is an example:
+标准元素的平台扩展属性也可以通过加上平台通用名称作为前缀的方式声明。 Below is an example:
 
 ```html
 <!-- src 是 audio 元素的标准属性。 -->
