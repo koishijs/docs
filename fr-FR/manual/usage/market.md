@@ -10,7 +10,7 @@ prev:
 本节将介绍「插件市场」「插件配置」和「依赖管理」页面的使用方法。
 :::
 
-L'une des fonctionnalités clés de Koishi est sa puissante console.La console est une interface utilisateur conviviale qui encapsule la plupart des fonctionnalités de Koishi :
+L'une des fonctionnalités clés de Koishi est sa puissante console. La console est une interface utilisateur conviviale qui encapsule la plupart des fonctionnalités de Koishi :
 
 - Installation, désinstallation et mise à jour des plugins
 - 启用、停用和配置插件
@@ -19,13 +19,13 @@ L'une des fonctionnalités clés de Koishi est sa puissante console.La console e
 - Surveillance de l'état, statistiques des données
 - Voir le journal
 
-本节中我们将以 [echo](../../plugins/common/echo.md) 插件为例来演示插件的安装与配置。echo 插件注册了一个名为 `echo` 的指令，调用此指令可以将输入原样输出给用户。
+本节中我们将以 [echo](../../plugins/common/echo.md) 插件为例来演示插件的安装与配置。 echo 插件注册了一个名为 `echo` 的指令，调用此指令可以将输入原样输出给用户。
 
 ## Découverte de la console
 
 Une fois que vous avez réussi à installer le projet modèle ou le starter pack, la console s'ouvrira automatiquement.
 
-L'interface de la console est principalement divisée en deux parties : à gauche se trouve la barre d'activités permettant de basculer entre les différentes pages à droite.Sur les écrans larges, il y a également une barre d'état en bas, qui affiche principalement l'état d'exécution du robot.
+L'interface de la console est principalement divisée en deux parties : à gauche se trouve la barre d'activités permettant de basculer entre les différentes pages à droite. Sur les écrans larges, il y a également une barre d'état en bas, qui affiche principalement l'état d'exécution du robot.
 
 ![home](/manual/console/home.light.webp) {.light-only}
 
@@ -36,10 +36,10 @@ Au cours des prochaines sections, nous expliquerons en détail les fonctionnalit
 ## Installation de plugins
 
 :::warning
-Koishi 不对非官方插件的安全性做任何保证。N'installez pas de plugins provenant de sources inconnues, car ils peuvent rendre Koishi instable, voire entraîner des conséquences plus graves. Si vous rencontrez des problèmes après avoir installé un plugin, veuillez signaler le problème dans le groupe d'utilisateurs ou le forum. De plus, certains plugins portent l'étiquette "Non sécurisé" et ne bénéficient pas du support de la communauté officielle.
+Koishi 不对非官方插件的安全性做任何保证。 N'installez pas de plugins provenant de sources inconnues, car ils peuvent rendre Koishi instable, voire entraîner des conséquences plus graves. Si vous rencontrez des problèmes après avoir installé un plugin, veuillez signaler le problème dans le groupe d'utilisateurs ou le forum. De plus, certains plugins portent l'étiquette "Non sécurisé" et ne bénéficient pas du support de la communauté officielle.
 :::
 
-Accédez à la page "Marketplace des plugins". Vous y trouverez tous les plugins disponibles. 在搜索框中输入 `echo`，找到我们想要的插件，点击「添加」按钮，然后在弹出的对话框中点击「安装」。Attendez un moment, le plugin est maintenant installé avec succès.
+Accédez à la page "Marketplace des plugins". Vous y trouverez tous les plugins disponibles. 在搜索框中输入 `echo`，找到我们想要的插件，点击「添加」按钮，然后在弹出的对话框中点击「安装」。 Attendez un moment, le plugin est maintenant installé avec succès.
 
 ![select-version](/manual/console/select-version.light.webp) {.light-only}
 
@@ -55,12 +55,12 @@ Koishi n'active pas automatiquement les plugins que vous venez d'installer. Vous
 
 À ce stade, vous verrez que le nom du plugin echo est en gris, ce qui signifie qu'il n'est pas encore en cours d'exécution. Le plugin echo n'a pas d'options de configuration, donc la page de détails à droite est vide. Vous pouvez cliquer sur le bouton "Activer le plugin" en haut à droite, puis attendre le message "Activation réussie" pour confirmer que le plugin echo est maintenant actif.
 
-La désactivation d'un plugin est tout aussi simple.La désactivation d'un plugin ne supprime ni son code ni sa configuration, vous pouvez donc le réactiver à tout moment. Cliquez sur le bouton "Désactiver le plugin" en haut à droite, et le plugin sera désactivé.
+La désactivation d'un plugin est tout aussi simple. La désactivation d'un plugin ne supprime ni son code ni sa configuration, vous pouvez donc le réactiver à tout moment. Cliquez sur le bouton "Désactiver le plugin" en haut à droite, et le plugin sera désactivé.
 
 ## Configuration des plugins
 
 :::warning
-在配置插件的过程中，请大家记住这个原则：**如无必要，勿动配置**。Koishi a été conçu pour allier extensibilité et praticité, et de nombreuses fonctionnalités de base sont fournies sous la forme de plugins pré-installés. Les pages "Marketplace des plugins" et "Configuration des plugins" sont elles-mêmes fournies par les plugins market et config pré-installés. Étant donné que tous les plugins pré-installés sont préconfigurés, vous n'avez généralement pas besoin de modifier leur configuration. La modification arbitraire de la configuration des plugins ou la suppression de plugins pré-installés peut entraîner des dysfonctionnements de Koishi.
+在配置插件的过程中，请大家记住这个原则：**如无必要，勿动配置**。 Koishi a été conçu pour allier extensibilité et praticité, et de nombreuses fonctionnalités de base sont fournies sous la forme de plugins pré-installés. Les pages "Marketplace des plugins" et "Configuration des plugins" sont elles-mêmes fournies par les plugins market et config pré-installés. Étant donné que tous les plugins pré-installés sont préconfigurés, vous n'avez généralement pas besoin de modifier leur configuration. La modification arbitraire de la configuration des plugins ou la suppression de plugins pré-installés peut entraîner des dysfonctionnements de Koishi.
 :::
 
 Bien que le plugin echo n'ait pas besoin de configuration, les plugins plus complexes offrent souvent de nombreuses options de configuration pour permettre aux utilisateurs de contrôler leur comportement. L'image suivante montre la page de configuration du plugin novelai.
@@ -101,7 +101,7 @@ Si un plugin déjà installé n'apparaît pas dans la liste des plugins, vous po
 ### Suppression de plugins ou de groupes
 
 :::danger
-注意：此操作无法被撤销，如果你想要恢复之前的配置，只能再次手动添加。Faites preuve de prudence.
+注意：此操作无法被撤销，如果你想要恢复之前的配置，只能再次手动添加。 Faites preuve de prudence.
 :::
 
 Sur n'importe quelle page de configuration de plugin, cliquez sur le bouton "Supprimer le plugin" en haut à droite pour supprimer la configuration du plugin. De même, dans la page de configuration du groupe, cliquez sur le bouton "Supprimer le groupe" en haut à droite pour supprimer ce groupe. Lorsque vous supprimez un groupe, tous les plugins qui s'y trouvent sont également supprimés.
