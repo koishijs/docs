@@ -25,7 +25,7 @@ You should choose this method in general.
 
 ## Start
 
-安装完成后，点击 Koishi 图标即可启动。The Koishi Console would be opened after a few seconds. Now you can start using Koishi.
+安装完成后，点击 Koishi 图标即可启动。 The Koishi Console would be opened after a few seconds. Now you can start using Koishi.
 
 ## Other Downloads
 
