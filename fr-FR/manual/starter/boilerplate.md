@@ -34,13 +34,13 @@ Koishi 需要 [Node.js](https://nodejs.org/) (最低 v18，推荐使用 LTS) 运
 
 ![home](/manual/nodejs/home-light.webp) {.light-only}
 
-在这里可以看到两个巨大的按钮，分别对应着 **LTS (长期维护版)** 和 **Current (最新版本)**。Nous vous recommandons de choisir la version LTS plus stable. Vous pouvez cliquer sur le bouton pour télécharger le package d'installation.
+在这里可以看到两个巨大的按钮，分别对应着 **LTS (长期维护版)** 和 **Current (最新版本)**。 Nous vous recommandons de choisir la version LTS plus stable. Vous pouvez cliquer sur le bouton pour télécharger le package d'installation.
 
 Ensuite, exécutez le package d'installation téléchargé et suivez les instructions pour terminer le processus d'installation.
 
 ### Installer la gestionnaire de paquets
 
-Node.js 自带名为 [npm](https://www.npmjs.com/) 的包管理器，你可以直接使用它。我们同时也推荐功能更强大的 [yarn](https://classic.yarnpkg.com/) 作为包管理器。Son installation est très simple, il vous suffit d'ouvrir une ligne de commande et de saisir la commande suivante :
+Node.js 自带名为 [npm](https://www.npmjs.com/) 的包管理器，你可以直接使用它。我们同时也推荐功能更强大的 [yarn](https://classic.yarnpkg.com/) 作为包管理器。 Son installation est très simple, il vous suffit d'ouvrir une ligne de commande et de saisir la commande suivante :
 
 ```sh
 # Installation de yarn
@@ -91,7 +91,7 @@ Ouvrez une ligne de commande et accédez au répertoire dans lequel vous souhait
 
 - Windows：`C:\dev` 或者 `D:\dev` (也不要直接在盘根创建项目，最好是建一层目录)
 - 其他操作系统：`~/dev`
-  :::
+:::
 
 Saisissez la commande suivante pour créer le projet modèle de Koishi :
 
@@ -111,7 +111,7 @@ Suivez les instructions pour terminer le processus d'initialisation.
 
 ## Démarre l'application Koishi
 
-Si vous avez suivi avec succès les étapes ci-dessus, votre application devrait déjà être en cours d'exécution et la console Koishi devrait s'afficher. 如果你想要关闭应用，可以在命令行中按下 `Ctrl+C` 组合键。Lorsque l'application est arrêtée, vous pouvez exécuter la commande suivante pour la redémarrer :
+Si vous avez suivi avec succès les étapes ci-dessus, votre application devrait déjà être en cours d'exécution et la console Koishi devrait s'afficher. 如果你想要关闭应用，可以在命令行中按下 `Ctrl+C` 组合键。 Lorsque l'application est arrêtée, vous pouvez exécuter la commande suivante pour la redémarrer :
 
 :::tabs code
 
