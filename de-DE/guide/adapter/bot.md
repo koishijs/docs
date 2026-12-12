@@ -115,7 +115,7 @@ class DiscordBot<C extends Context> extends Bot<C> {
 
 ### 使用 HTTP 服务 {#http-service}
 
-让我们进一步完成上面的代码。Discord 的 API 是 Restful 的，并且需要 `Authorization` 请求头。我们通过在 `Internal` 类中传入一个 `http` 对象简化网络请求的写法：
+让我们进一步完成上面的代码。 Discord 的 API 是 Restful 的，并且需要 `Authorization` 请求头。我们通过在 `Internal` 类中传入一个 `http` 对象简化网络请求的写法：
 
 ```ts{5,9,17-20}
 class Internal {
