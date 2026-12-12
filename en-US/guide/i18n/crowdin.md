@@ -118,7 +118,7 @@ zh-CN/
 package.json
 ```
 
-这里有[一个示例项目](https://github.com/koishijs/docs)可以参考。·
+这里有[一个示例项目](https://github.com/koishijs/docs)可以参考。 ·
 
 ## 上传项目文件
 
