@@ -24,7 +24,7 @@ Die Installation von Koishi über das Installationspaket ist die empfohlene Inst
 
 ## 启动
 
-安装完成后，点击 Koishi 图标即可启动。Warten Sie einige Sekunden, bis die Koishi-Konsole geöffnet wird. Jetzt können Sie Koishi verwenden.
+安装完成后，点击 Koishi 图标即可启动。 Warten Sie einige Sekunden, bis die Koishi-Konsole geöffnet wird. Jetzt können Sie Koishi verwenden.
 
 ## Andere Auswahlmöglichkeiten
 
