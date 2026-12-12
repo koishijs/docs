@@ -51,7 +51,7 @@ Vous avez peut-être remarqué que la commande « help » est elle-même une com
 
 在上面的用法中，我们接触到了两个新的概念：**参数 (Argument)** 和 **选项 (Option)**。
 
-参数分为必选参数和可选参数，分别用尖括号 `<>` 和方括号 `[]` 表示。Une commande peut avoir un nombre quelconque d'arguments, et leur ordre est fixe. Les utilisateurs doivent saisir les arguments dans l'ordre spécifié par la commande. Les arguments obligatoires doivent apparaître avant les arguments facultatifs. Si les utilisateurs ne fournissent pas un nombre suffisant d'arguments obligatoires, le plugin génère généralement un message d'erreur. Les arguments supplémentaires fournis par les utilisateurs sont ignorés.
+参数分为必选参数和可选参数，分别用尖括号 `<>` 和方括号 `[]` 表示。 Une commande peut avoir un nombre quelconque d'arguments, et leur ordre est fixe. Les utilisateurs doivent saisir les arguments dans l'ordre spécifié par la commande. Les arguments obligatoires doivent apparaître avant les arguments facultatifs. Si les utilisateurs ne fournissent pas un nombre suffisant d'arguments obligatoires, le plugin génère généralement un message d'erreur. Les arguments supplémentaires fournis par les utilisateurs sont ignorés.
 
 Par exemple, la commande « help » a un argument facultatif qui représente le nom de la commande à consulter. La commande « echo » a un argument obligatoire qui représente le message à envoyer. Voici ce qui se passe si l'utilisateur ne fournit pas l'argument obligatoire :
 
@@ -62,7 +62,7 @@ Par exemple, la commande « help » a un argument facultatif qui représente le 
 </chat-message>
 </chat-panel>
 
-Les options contrôlent également le comportement d'une commande. 它通常以 `-` 或 `--` 开头，后面不带空格地跟着一个固定的单词，称为选项名称。Les options n'ont pas d'ordre spécifique, mais il est généralement recommandé de les placer avant les arguments. Par exemple, nous pouvons essayer ceci :
+Les options contrôlent également le comportement d'une commande. 它通常以 `-` 或 `--` 开头，后面不带空格地跟着一个固定的单词，称为选项名称。 Les options n'ont pas d'ordre spécifique, mais il est généralement recommandé de les placer avant les arguments. Par exemple, nous pouvons essayer ceci :
 
 <chat-panel>
 <chat-message nickname="Alice">echo &lt;image url="https://koishi.chat/logo.png"/&gt;</chat-message>
@@ -73,9 +73,9 @@ Les options contrôlent également le comportement d'une commande. 它通常以 
 </chat-message>
 </chat-panel>
 
-在上面的例子中，我们使用了 `-E` 选项，成功改变了输出的内容。Nous expliquerons plus en détail comment cela fonctionne dans les sections suivantes.
+在上面的例子中，我们使用了 `-E` 选项，成功改变了输出的内容。 Nous expliquerons plus en détail comment cela fonctionne dans les sections suivantes.
 
-Les arguments peuvent être également de longueur fixe ou variable. Les arguments de longueur fixe ne peuvent pas contenir d'espaces, tandis que les arguments de longueur variables le peuvent. 变长参数通过参数名前后的 `...` 来指示，例如 `echo` 指令的参数就是一个变长参数。Si vous souhaitez saisir du contenu contenant des espaces pour un argument de longueur fixe, vous pouvez utiliser des guillemets pour l'encadrer, par exemple :
+Les arguments peuvent être également de longueur fixe ou variable. Les arguments de longueur fixe ne peuvent pas contenir d'espaces, tandis que les arguments de longueur variables le peuvent. 变长参数通过参数名前后的 `...` 来指示，例如 `echo` 指令的参数就是一个变长参数。 Si vous souhaitez saisir du contenu contenant des espaces pour un argument de longueur fixe, vous pouvez utiliser des guillemets pour l'encadrer, par exemple :
 
 <chat-panel>
 <chat-message nickname="Alice">help "foo bar"</chat-message>
@@ -114,7 +114,7 @@ En d'autres termes, une commande peut être déclenchée si :
 - 消息以 `nickname` 开头，后面可以有逗号或空白字符，再后面是指令调用
 - 消息以 @机器人 开头 (可以有多个 `@`，但至少一个是机器人账号)，后面是指令调用
 
-Pour les guildes contenant un grand nombre de personnes ou plusieurs robots, nous vous recommandons fortement de configurer de préfixes de déclenchement différents pour chaque robot.En revanche, dans les canaux directs, il n'y aura pas de problème des erreurs de commande déclenchée, donc il n'y a les restrictions ci-dessus. Les commandes sans préfixes de déclenchement peuvent également être exécutés normalement.
+Pour les guildes contenant un grand nombre de personnes ou plusieurs robots, nous vous recommandons fortement de configurer de préfixes de déclenchement différents pour chaque robot. En revanche, dans les canaux directs, il n'y aura pas de problème des erreurs de commande déclenchée, donc il n'y a les restrictions ci-dessus. Les commandes sans préfixes de déclenchement peuvent également être exécutés normalement.
 
 ::: tip
 **关于 `prefix` 的几点提示：**
@@ -122,7 +122,7 @@ Pour les guildes contenant un grand nombre de personnes ou plusieurs robots, nou
 1. `prefix` 是一个列表，默认值为 `['']` 表示无需前缀也能触发；将列表清空会导致所有指令都无法通过 `prefix` 触发 (但仍然可以通过私聊或 `nickname` 或 @机器人 触发)
 2. 如果你在 `prefix` 中设置了多个值，例如 `['.', '/', '']`，那么 `.`, `/` 或无前缀都能触发指令；但由于 Koishi 是按顺序匹配各个前缀的，因此空串 `''` 必须写在最后一个
 3. 可以为不同的会话设置不同的 `prefix`，具体请参考 [过滤器](./customize.md#filters) 一节
-   :::
+:::
 
 ## sous-commande
 
