@@ -2,7 +2,7 @@
 
 ## Quotes
 
-Like most command line tools, you can use single or double quotes to wrap arguments, the content within the quotes will be treated as a separate argument.This is very useful in many scenarios:
+Like most command line tools, you can use single or double quotes to wrap arguments, the content within the quotes will be treated as a separate argument. This is very useful in many scenarios:
 
 - Passing parameters with spaces (by default, spaces would be treated as delimiters between parameters)
 - Passing parameters starting with `-` (by default, text starting with `-` would be treated as options)
@@ -32,7 +32,7 @@ In the daily use, it is not surprise that you make typos. In this case, Koishi w
 
 <chat-panel>
 <chat-message nickname="Alice">ecko hello</chat-message>
-<chat-message nickname="Koishi">Do you mean "echo"?Send a period to apply the suggestion.</chat-message>
+<chat-message nickname="Koishi">Do you mean "echo"? Send a period to apply the suggestion.</chat-message>
 <chat-message nickname="Alice">.</chat-message>
 <chat-message nickname="Koishi">hello</chat-message>
 </chat-panel>
