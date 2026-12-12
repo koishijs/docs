@@ -43,7 +43,7 @@ git config --global user.email "you@example.com"
 
 ### 注册 GitHub
 
-通常来说我还会建议你注册一个 GitHub 账号。[GitHub](https://github.com) 是一个代码托管平台，我们可以在上面创建仓库来存放我们的代码。由于篇幅有限，请在互联网搜索相关的教程，自行完成注册。如果发现无法注册，也不用担心，你仍然可以在本地进行开发。
+通常来说我还会建议你注册一个 GitHub 账号。 [GitHub](https://github.com) 是一个代码托管平台，我们可以在上面创建仓库来存放我们的代码。由于篇幅有限，请在互联网搜索相关的教程，自行完成注册。如果发现无法注册，也不用担心，你仍然可以在本地进行开发。
 
 ## 安装 Koishi
 
@@ -54,7 +54,7 @@ Ouvrez une ligne de commande et accédez au répertoire dans lequel vous souhait
 
 - Windows：`C:\dev` 或者 `D:\dev` (也不要直接在盘根创建项目，最好是建一层目录)
 - 其他操作系统：`~/dev`
-  :::
+:::
 
 Saisissez la commande suivante pour créer le projet modèle de Koishi :
 
