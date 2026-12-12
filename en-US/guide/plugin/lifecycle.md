@@ -1,12 +1,12 @@
 # Lifecycle
 
-在 [事件系统](../basic/events.md) 中，我们已经了解了由聊天平台推送的会话事件。In addition to these, Koishi also provides various lifecycle events. These events are triggered at specific phases during Koishi's lifetime, and you can implement various functionalities by listening to them. This section mainly introduces some core events relevant to plugin development.
+在 [事件系统](../basic/events.md) 中，我们已经了解了由聊天平台推送的会话事件。 In addition to these, Koishi also provides various lifecycle events. These events are triggered at specific phases during Koishi's lifetime, and you can implement various functionalities by listening to them. This section mainly introduces some core events relevant to plugin development.
 
 要了解 Koishi 所提供的全部事件，可以参考 [事件列表](../../api/core/events.md)。
 
 ## 异步加载与 `ready` 事件
 
-`ready` 事件在应用启动时触发。If a plugin is loaded while the application is already in a started state, the ready event will be triggered immediately. 在下面的场景建议将逻辑放入 `ready` 事件：
+`ready` 事件在应用启动时触发。 If a plugin is loaded while the application is already in a started state, the ready event will be triggered immediately. 在下面的场景建议将逻辑放入 `ready` 事件：
 
 - Contains asynchronous operations (e.g., file operations, network requests, etc.)
 - Actions to be performed only after all other plugins have been loaded
@@ -15,7 +15,7 @@
 
 ### Unload Plugins
 
-We have previously understood how to enable plugins; Koishi also supports disabling a plugin at runtime. `ctx.plugin()` returns a `Fork`.Call `fork.dispose()` to disable a plugin.
+We have previously understood how to enable plugins; Koishi also supports disabling a plugin at runtime. `ctx.plugin()` returns a `Fork`. Call `fork.dispose()` to disable a plugin.
 
 ```ts
 import { Context } from 'koishi'
@@ -46,7 +46,7 @@ ctx.registry.delete(plugin)
 
 Koishi's plugin system supports hot reloading, meaning that any plugin might be loaded and unloaded multiple times at runtime. To make this possible, all side effects of a plugin must be cleaned up when it is unloaded.
 
-绝大部分 `ctx` 方法都会在在插件被停用自动回收副作用；然而，如果你使用了 `ctx` 之外的方法，你的代码还可能通过其他方式引入副作用，这时就需要通过 `dispose` 事件来手动清除它们。Below is an example:
+绝大部分 `ctx` 方法都会在在插件被停用自动回收副作用；然而，如果你使用了 `ctx` 之外的方法，你的代码还可能通过其他方式引入副作用，这时就需要通过 `dispose` 事件来手动清除它们。 Below is an example:
 
 ```ts
 // An example server plugin
@@ -87,7 +87,7 @@ ctx.plugin(callback)
 
 The primary reason for this design is that plugins often consume resources. Activating a plugin multiple times could lead to unexpected issues. For instance, a plugin might register a specific command; activating it multiple times would result in multiple registrations of the same command, creating ambiguity when the command is invoked.
 
-However, this doesn't mean that all plugins should not be reused. 如果你真的有这样的需求，Koishi 也提供了方法——只需声明插件的 `reusable` 属性为 `true` 即可。Here's an example:
+However, this doesn't mean that all plugins should not be reused. 如果你真的有这样的需求，Koishi 也提供了方法——只需声明插件的 `reusable` 属性为 `true` 即可。 Here's an example:
 
 ```ts title=reply.ts
 export const name = 'reply'
@@ -150,7 +150,7 @@ export function apply(ctx: Context) {
 }
 ```
 
-我们可以看到，上面的插件并没有声明 `reusable` 属性，取而代之的是监听了 `fork` 事件。`fork` 是一个生命周期事件，当插件每次被调用时都会触发。因此，我们可以在 `fork` 事件中对共享状态进行更新。我们每创建一个新的 `Fork` 对象，就会增加一次 `count`；而每当 `Fork` 对象被停用，就会减少一次 `count`；当用户调用指令时，我们只需要返回 `count` 的值即可。
+我们可以看到，上面的插件并没有声明 `reusable` 属性，取而代之的是监听了 `fork` 事件。 `fork` 是一个生命周期事件，当插件每次被调用时都会触发。因此，我们可以在 `fork` 事件中对共享状态进行更新。我们每创建一个新的 `Fork` 对象，就会增加一次 `count`；而每当 `Fork` 对象被停用，就会减少一次 `count`；当用户调用指令时，我们只需要返回 `count` 的值即可。
 
 `fork` 事件实际上将插件分割成了两个不同的作用域。外侧的代码仍然只会被执行一次，对应着不可重用的部分；而内侧的代码则会被执行多次，对应着可重用的部分。在上面的例子中，只需将指令的注册放在外侧作用域中，这样就不用担心重复注册的问题了。
 
