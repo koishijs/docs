@@ -7,7 +7,7 @@
 
 - HTML 中标签 `<u>` 的定义是「表意不清标注元素」，而 Koishi 这里只使用了下划线的功能
 - HTML 中图像对应 `<img>` 标签，而 Koishi 中则是 `<image>`，并且语法也不相同
-  :::
+:::
 
 ## Basic Elements
 
