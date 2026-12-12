@@ -60,7 +60,7 @@ There are currently 14 base categories:
 
 </div>
 
-These categories are maintained by the Koishi team and are usually assigned within a week of the plugin's release.A few plugins may not fall into any category. If you believe your plugin has been misclassified, you can submit an issue to us.
+These categories are maintained by the Koishi team and are usually assigned within a week of the plugin's release. A few plugins may not fall into any category. If you believe your plugin has been misclassified, you can submit an issue to us.
 
 ## Plugin Sorting
 
